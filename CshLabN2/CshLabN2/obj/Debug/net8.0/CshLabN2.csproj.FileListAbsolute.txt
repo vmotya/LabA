@@ -1,0 +1,14 @@
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\bin\Debug\net8.0\CshLabN2.exe
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\bin\Debug\net8.0\CshLabN2.deps.json
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\bin\Debug\net8.0\CshLabN2.runtimeconfig.json
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\bin\Debug\net8.0\CshLabN2.dll
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\bin\Debug\net8.0\CshLabN2.pdb
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\obj\Debug\net8.0\CshLabN2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\obj\Debug\net8.0\CshLabN2.AssemblyInfoInputs.cache
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\obj\Debug\net8.0\CshLabN2.AssemblyInfo.cs
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\obj\Debug\net8.0\CshLabN2.csproj.CoreCompileInputs.cache
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\obj\Debug\net8.0\CshLabN2.dll
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\obj\Debug\net8.0\refint\CshLabN2.dll
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\obj\Debug\net8.0\CshLabN2.pdb
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\obj\Debug\net8.0\CshLabN2.genruntimeconfig.cache
+C:\Users\vmotya\source\repos\CshLabN2\CshLabN2\obj\Debug\net8.0\ref\CshLabN2.dll
